@@ -41,5 +41,4 @@ This IoT project allows users to control a fan remotely using a web interface bu
 - Ensure you have the necessary GPIO permissions (`sudo` if needed).
 - Tested on Raspberry Pi 4 with Raspberry Pi OS Lite (64-bit).
 
-## Author
-Saket Chahal
+
